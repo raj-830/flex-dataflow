@@ -26,7 +26,7 @@ The project is organized into a root module and a reusable child module:
 2.  **Configure your variables:**
     Create a `terraform.tfvars` file and provide your specific project details:
     ```hcl
-    project_id            = "easysaas-adc-demo"
+    gcp_project_id        = "easysaas-adc-demo"
     region                = "us-central1"
     job_name              = "test-raj1"
     service_account_email = "infra-manager-sa@easysaas-adc-demo.iam.gserviceaccount.com"
@@ -44,7 +44,7 @@ The project is organized into a root module and a reusable child module:
 
 | Name | Description | Type | Default |
 | :--- | :--- | :--- | :--- |
-| `project_id` | The GCP Project ID | `string` | `easysaas-adc-demo` |
+| `gcp_project_id` | The GCP Project ID | `string` | `easysaas-adc-demo` |
 | `region` | The GCP region for the Dataflow job | `string` | `us-central1` |
 | `job_name` | The name of the Dataflow job | `string` | `test-raj1` |
 | `template_gcs_path` | GCS path to the Flex Template spec | `string` | `gs://dataflow-templates-us-central1/latest/flex/Google_Cloud_to_Neo4j` |
