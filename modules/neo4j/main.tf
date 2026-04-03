@@ -4,7 +4,7 @@
 resource "google_dataflow_flex_template_job" "neo4j_job" {
   provider = google-beta
 
-  project = var.project_id
+  project = var.gcp_project_id
   region  = var.region
   name    = var.job_name
 

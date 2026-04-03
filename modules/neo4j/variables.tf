@@ -1,4 +1,4 @@
-variable "project_id" {
+variable "gcp_project_id" {
   type        = string
   description = "The GCP Project ID"
   default     = "easysaas-adc-demo"

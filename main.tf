@@ -2,7 +2,7 @@
 module "neo4j_dataflow" {
   source = "./modules/neo4j"
 
-  project_id            = var.project_id
+  gcp_project_id        = var.gcp_project_id
   region                = var.region
   job_name              = var.job_name
   template_gcs_path     = var.template_gcs_path
